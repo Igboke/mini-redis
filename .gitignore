@@ -1,0 +1,23 @@
+# Rust build output
+/target/
+
+# Local database / append-only files
+*.aof
+*.rdb
+dump.rdb
+appendonly.aof
+mini-redis-data/
+
+# Editor and OS noise
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Local notes that should never be committed
+notes-private.md
+.env
+.env.local
+
+number_guessing_game
