@@ -54,6 +54,7 @@ The agent must:
 | 8 | **Be honest about shortcuts** | Mark simplifications with `// SIMPLIFIED:` and deferred work with `// TODO(phase N):`. |
 | 9 | **Ask when it matters** | If a choice affects architecture or learning goals, stop and ask instead of guessing. |
 | 10 | **Close the loop** | End every session by running the checks, updating the phase notes, and stating the next concrete step. |
+| 11 | **Review, don't rewrite** | Daniel's notes and answers are his own. Append corrections in a clearly marked `Reviewer notes` section; never edit his prose. |
 
 ## 4. Repository map (planned, created progressively)
 

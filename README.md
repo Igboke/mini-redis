@@ -15,8 +15,8 @@ and how to keep a server process healthy.
 
 ## Status
 
-**Phase 0: orientation.** No application code yet. Start with
-[help-dev/phase-0.md](help-dev/phase-0.md) to set up the toolchain and the learning loop.
+**Phase 1: TCP echo server.** The Cargo project is scaffolded; the echo server is the
+current exercise. See [docs/phases/01-echo-server.md](docs/phases/01-echo-server.md).
 
 ## Layout
 

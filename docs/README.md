@@ -9,6 +9,7 @@ explain *why it is this way* and *what to learn next*.
 |------|------------|
 | [roadmap.md](roadmap.md) | The full phase plan: build, learn, Google, done |
 | [phases/00-orientation.md](phases/00-orientation.md) | Phase 0 study sheet: the mental model |
+| [phases/01-echo-server.md](phases/01-echo-server.md) | Phase 1 study sheet: sockets, bytes, threads |
 | [decisions/](decisions/) | Architecture Decision Records (ADRs) |
 | [decisions/0000-template.md](decisions/0000-template.md) | Template for new decisions |
 
@@ -35,5 +36,6 @@ different decision.
 
 ## Notes
 
-Phase notes are written by Daniel, not by the agent. Rough notes are fine. The act of
-writing "what confused me" is part of learning. Use `docs/phases/NN-notes.md`.
+Phase notes are written by Daniel. The agent may append a clearly marked `Reviewer notes`
+section with corrections, but never rewrites Daniel's answers. Rough notes are fine. The
+act of writing "what confused me" is part of learning. Use `docs/phases/NN-notes.md`.
